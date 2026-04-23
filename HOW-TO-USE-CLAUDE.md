@@ -453,5 +453,5 @@ Withhold: finance skills, legal skills, CEO/COO/CTO role skills.
 
 ---
 
-*Built for CodersHub Innovations — Yaoundé, Cameroon 🇨🇲*
+*Built for CodersHub Innovations — Buea, Cameroon 🇨🇲*
 *"We Stand for Builders"*
